@@ -1,6 +1,9 @@
 import type {ElementType} from 'react'
 import {FunctionComponent} from 'react'
-import {PreviewCard, SanityDefaultPreview} from 'sanity'
+import {
+  PreviewCard,
+  SanityDefaultPreview,
+} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
 import {useStateLink} from 'sanity/router'
 
 export type PageLinkProps = {
